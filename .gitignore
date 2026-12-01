@@ -8,3 +8,4 @@ data/
 *.mmdb
 .pytest_cache/
 models/*.joblib
+.env.example/
