@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+data/
+*.mmdb
+.pytest_cache/
+models/*.joblib

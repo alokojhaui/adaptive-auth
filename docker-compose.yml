@@ -1,0 +1,13 @@
+services:
+  adaptive-auth:
+    build: .
+    ports:
+      - "9000:9000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LOGIN_DB: /data/login.db
+      AUTH_DB: /data/auth.db
+    volumes:
+      - ./data:/data
